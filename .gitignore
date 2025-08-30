@@ -1,0 +1,5 @@
+
+---
+
+### Arquivo **.gitignore**
+Esse arquivo impede que pastas temporárias do .NET (como bin/ e obj/) sejam enviadas pro GitHub.
